@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AccountX Academy</title>
+
+    <link rel="stylesheet" href="{% static 'css/so.css' %}">
+</head>
+
+<body class="background">
+
+    <!-- Contact Header -->
+    <section class="contact-header">
+        <div class="cont">
+            <span class="small-title">ACCOUNTX ACADEMY</span>
+
+            <h1 class="ask">
+                For Admission & All Classes, Contact Us
+            </h1>
+
+            <p class="feat">
+                Get in touch for personalized tuition class inquiries and support.
+            </p>
+        </div>
+    </section>
+
+    <!-- Admission Enquiry Form -->
+    <section class="form-section">
+
+        <div class="form-container">
+
+            <div class="form-heading">
+                <h2>Admission Enquiry</h2>
+                <p>
+                    Please fill in the details below. We will contact you soon.
+                </p>
+            </div>
+
+            <form method="POST" action="">
+                {% csrf_token %}
+
+                <div class="bat">
+
+                    <div class="kay">
+                        <label for="student_name">Student Full Name</label>
+                        <input
+                            type="text"
+                            id="student_name"
+                            name="student_name"
+                            class="me"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="nay">
+                        <label for="student_class">Student Class</label>
+                        <input
+                            type="text"
+                            id="student_class"
+                            name="student_class"
+                            class="were"
+                            placeholder="Enter student class"
+                            required
+                        >
+                    </div>
+
+                    <div class="pipe">
+                        <label for="student_syllabus">Student Syllabus</label>
+                        <input
+                            type="text"
+                            id="student_syllabus"
+                            name="student_syllabus"
+                            class="read"
+                            placeholder="Enter student syllabus"
+                            required
+                        >
+                    </div>
+
+                    <div class="clay">
+                        <label for="parent_whatsapp">Parent's WhatsApp Number</label>
+                        <input
+                            type="tel"
+                            id="parent_whatsapp"
+                            name="parent_whatsapp"
+                            class="rell"
+                            placeholder="Enter contact number"
+                            pattern="[0-9+\-\s]{10,15}"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <button type="submit" class="rol">
+                    Submit Your Inquiry Now
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="sad">
+
+        <div class="per">
+
+            <div class="ray">
+                <u>Education</u>
+            </div>
+
+            <p class="lose">
+                Providing tailored tuition for +1 and +2 Commerce
+                and Classes 5 to 8 Mathematics.
+            </p>
+
+            <div class="pot">
+
+                <a href="https://www.instagram.com/accountxacademy?igsh=MWp6cGQyZGJqY3lkMg==/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   title="Follow us on Instagram">
+
+                    <img src="{% static 'images/instagram-icon.png' %}"
+                         alt="Instagram"
+                         width="40"
+                         height="40">
+                </a>
+
+                <a href="mailto:accxacademy@gmail.com?subject=Hello&body=I%20want%20to%20contact%20you"
+                   title="Send us an email">
+
+                    <img src="{% static 'images/email-icon.png' %}"
+                         alt="Email"
+                         width="40"
+                         height="40">
+                </a>
+
+                <a href="https://wa.me/919497866505?text=Hello%20I%20want%20to%20contact%20you"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   title="Contact us on WhatsApp">
+
+                    <img src="{% static 'images/whatsapp-icon.png' %}"
+                         alt="WhatsApp"
+                         width="40"
+                         height="40">
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="pine">
+
+            <div class="vibe">
+
+                <h3>FOR ADMISSION ENQUIRY</h3>
+
+                <p>+91 9497866505</p>
+
+                <p>accxacademy@gmail.com</p>
+
+                <div class="footer-bottom">
+                    © 2026 AccountX Academy. All rights reserved.
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

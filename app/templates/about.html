@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | AccountX Academy</title>
+
+    <link rel="stylesheet" href="{% static 'css/loose.css' %}">
+</head>
+
+<body class="background">
+
+    <!-- ABOUT US SECTION -->
+
+    <section class="about-section">
+
+        <!-- PAGE HEADING -->
+
+        <div class="day">
+            <div class="tion">
+                What We Do?
+            </div>
+
+            <p class="about-subtitle">
+                Empowering students through quality education, personal attention,
+                and effective online learning.
+            </p>
+        </div>
+
+
+        <!-- ABOUT CONTENT -->
+
+        <div class="late">
+
+            <!-- ABOUT TEXT -->
+
+            <div class="ne">
+
+                <div class="fire">
+
+                    At our Online Tuition Center, we are committed to providing
+                    high-quality and result-oriented learning for Plus One (+1)
+                    and Plus Two (+2) students, with a strong focus on core commerce
+                    subjects such as Accountancy, Business Studies, and Economics,
+                    helping students build a clear understanding of concepts while
+                    preparing them confidently for their academic examinations
+                    and future careers.
+
+                    <br><br>
+
+                    Our teaching approach is designed to simplify complex topics
+                    through structured lessons, real-life examples, and step-by-step
+                    explanations, ensuring that every student, regardless of their
+                    current level of understanding, can learn comfortably and develop
+                    strong analytical and problem-solving skills in commerce subjects.
+
+                    <br><br>
+
+                    We believe that every student deserves personal attention, clear
+                    guidance, and continuous academic support, which is why our online
+                    tuition classes focus on interactive learning, regular practice
+                    sessions, doubt-clearing support, and exam-focused preparation
+                    to help students achieve excellent results in their Plus One
+                    and Plus Two board examinations.
+
+                    <br><br>
+
+                    With a passion for teaching and a commitment to student success,
+                    our mission is to create a supportive and motivating learning
+                    environment where students gain confidence, strengthen their
+                    academic foundation in Accountancy, Business Studies, and
+                    Economics, and move forward toward their higher education and
+                    professional goals with clarity and success.
+
+                    <br><br>
+
+                    For Classes 5 to 8 Mathematics, we focus on building strong
+                    fundamental concepts through simple explanations, step-by-step
+                    problem solving, and regular practice sessions, ensuring that
+                    students clearly understand important mathematical topics and
+                    develop logical thinking and analytical skills that will support
+                    their academic growth in higher classes.
+
+                </div>
+
+
+                <!-- ENQUIRE BUTTON -->
+
+                <div class="enquire-area">
+
+                    <a href="{% url 'contact' %}" class="warming">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ABOUT IMAGE -->
+
+            <div class="cash">
+
+                <div class="layer">
+
+                    <img src="{% static 'images/bay.jpg' %}"
+                         alt="AccountX Academy Online Learning">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER SECTION -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- ABOUT -->
+
+            <div class="footer-about">
+
+                <img src="{% static 'images/logo-removebg-preview.png' %}"
+                     alt="AccountX Academy Logo"
+                     class="footer-logo">
+
+                <h3>AccountX Academy</h3>
+
+                <p>
+                    AccountX Academy provides quality online tuition classes
+                    with experienced guidance, individual attention, and
+                    effective learning support for students.
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="{% url 'home' %}">Home</a></li>
+                    <li><a href="{% url 'courses' %}">Courses</a></li>
+                    <li><a href="{% url 'care' %}">FAQ</a></li>
+                    <li><a href="{% url 'about' %}">About Us</a></li>
+                    <li><a href="{% url 'contact' %}">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    📧
+                    <a href="mailto:accountxacademy@gmail.com">
+                        accountxacademy@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    📱
+                    <a href="https://wa.me/91XXXXXXXXXX" target="_blank">
+                        WhatsApp Us
+                    </a>
+                </p>
+
+                <p>
+                    📍 Online Tuition Classes
+                </p>
+
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="footer-social">
+
+                <h3>Follow Us</h3>
+
+                <p>Connect with us through social media.</p>
+
+                <div class="social-icons">
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       aria-label="Instagram">
+
+                        <img src="{% static 'images/instagram-icon.png' %}"
+                             alt="Instagram">
+
+                    </a>
+
+                    <a href="mailto:accountxacademy@gmail.com"
+                       aria-label="Email">
+
+                        <img src="{% static 'images/email-icon.png' %}"
+                             alt="Email">
+
+                    </a>
+
+                    <a href="https://wa.me/91XXXXXXXXXX"
+                       target="_blank"
+                       aria-label="WhatsApp">
+
+                        <img src="{% static 'images/whatsapp-icon.png' %}"
+                             alt="WhatsApp">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 AccountX Academy. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

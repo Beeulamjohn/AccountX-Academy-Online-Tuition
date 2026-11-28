@@ -1,0 +1,745 @@
+
+/* =====================================
+   GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.background {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6ff;
+    color: #26334d;
+    min-height: 100vh;
+}
+
+
+/* =====================================
+   FAQ MAIN SECTION
+===================================== */
+
+.faq-section {
+    width: 94%;
+    max-width: 1600px;
+    margin: auto;
+    padding: 75px 0 100px;
+}
+
+
+/* =====================================
+   FAQ HEADING
+===================================== */
+
+.fee {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.jet {
+    font-size: 46px;
+    font-weight: 800;
+    color: #263b80;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.jet::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 5px;
+    background: linear-gradient(90deg, #4169e1, #9b59b6);
+    border-radius: 10px;
+    margin: 20px auto 0;
+}
+
+.faq-subtitle {
+    color: #69758d;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+
+/* =====================================
+   FAQ TWO COLUMN LAYOUT
+===================================== */
+
+.so {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+.mess,
+.miss {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+
+
+/* =====================================
+   FAQ CARDS
+===================================== */
+
+.faq-item {
+    width: 100%;
+    background: #ffffff;
+    padding: 32px 35px;
+    border-radius: 16px;
+    border: 1px solid #e5e9f5;
+    box-shadow: 0 8px 25px rgba(40, 54, 110, 0.07);
+    transition: all 0.3s ease;
+    min-height: 190px;
+    position: relative;
+    overflow: hidden;
+}
+
+.faq-item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    background: linear-gradient(180deg, #4169e1, #9b59b6);
+}
+
+.faq-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 35px rgba(40, 54, 110, 0.13);
+    border-color: #cbd5ff;
+}
+
+
+/* =====================================
+   FAQ QUESTIONS
+===================================== */
+
+.need,
+.rose,
+.any,
+.pay,
+.con,
+.call {
+    font-size: 21px;
+    font-weight: 700;
+    color: #293d80;
+    line-height: 1.5;
+    margin-bottom: 17px;
+}
+
+
+/* =====================================
+   FAQ ANSWERS
+===================================== */
+
+.more,
+.then,
+.wol,
+.roll,
+.jo,
+.sa {
+    font-size: 17px;
+    font-weight: 400;
+    color: #606b80;
+    line-height: 1.9;
+    text-align: left;
+}
+
+
+/* =====================================
+   FOOTER SECTION
+===================================== */
+
+.site-footer {
+    width: 100%;
+    background: linear-gradient(135deg, #172554, #263b80, #38245f);
+    color: #ffffff;
+    padding: 70px 0 0;
+}
+
+
+/* =====================================
+   FOOTER CONTAINER
+===================================== */
+
+.footer-container {
+    width: 94%;
+    max-width: 1600px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr 1.2fr 1fr;
+    gap: 45px;
+    padding-bottom: 55px;
+}
+
+
+/* =====================================
+   FOOTER HEADINGS
+===================================== */
+
+.footer-container h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.footer-container h3::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background: #a78bfa;
+    margin-top: 12px;
+    border-radius: 5px;
+}
+
+
+/* =====================================
+   FOOTER ABOUT
+===================================== */
+
+.footer-about {
+    max-width: 400px;
+}
+
+.footer-logo {
+    width: 95px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.footer-about h3 {
+    margin-bottom: 18px;
+}
+
+.footer-about p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #dbe4ff;
+}
+
+
+/* =====================================
+   FOOTER QUICK LINKS
+===================================== */
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 15px;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: #dbe4ff;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #c4b5fd;
+    padding-left: 7px;
+}
+
+
+/* =====================================
+   FOOTER CONTACT
+===================================== */
+
+.footer-contact p {
+    font-size: 15px;
+    color: #dbe4ff;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact p span {
+    margin-right: 8px;
+}
+
+.footer-contact a {
+    color: #dbe4ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-contact a:hover {
+    color: #c4b5fd;
+}
+
+
+/* =====================================
+   FOOTER SOCIAL MEDIA
+===================================== */
+
+.footer-social p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #dbe4ff;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    background: #172554;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: translateY(-5px);
+    background: #ddd6fe;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+
+/* =====================================
+   FOOTER COPYRIGHT
+===================================== */
+
+.footer-bottom {
+    width: 100%;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    padding: 23px 15px;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #dbe4ff;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   RESPONSIVE MEDIA QUERIES
+===================================== */
+
+
+/* =====================================
+   LARGE LAPTOPS AND DESKTOPS
+===================================== */
+
+@media (max-width: 1200px) {
+
+    .faq-section {
+        width: 92%;
+        padding: 65px 0 80px;
+    }
+
+    .so {
+        gap: 25px;
+    }
+
+    .faq-item {
+        padding: 28px 25px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1.2fr 1fr 1.2fr;
+        gap: 35px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS AND SMALL LAPTOPS
+===================================== */
+
+@media (max-width: 992px) {
+
+    .faq-section {
+        width: 90%;
+        padding: 55px 0 70px;
+    }
+
+    .fee {
+        margin-bottom: 45px;
+    }
+
+    .jet {
+        font-size: 38px;
+    }
+
+    .faq-subtitle {
+        font-size: 16px;
+    }
+
+    .so {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .mess,
+    .miss {
+        gap: 22px;
+    }
+
+    .faq-item {
+        min-height: auto;
+        padding: 28px 30px;
+    }
+
+    .need,
+    .rose,
+    .any,
+    .pay,
+    .con,
+    .call {
+        font-size: 20px;
+    }
+
+    .more,
+    .then,
+    .wol,
+    .roll,
+    .jo,
+    .sa {
+        font-size: 16px;
+    }
+
+    .site-footer {
+        padding-top: 55px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+        width: 90%;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE DEVICES
+===================================== */
+
+@media (max-width: 768px) {
+
+    .faq-section {
+        width: 92%;
+        padding: 45px 0 60px;
+    }
+
+    .fee {
+        margin-bottom: 35px;
+    }
+
+    .jet {
+        font-size: 32px;
+        line-height: 1.3;
+    }
+
+    .jet::after {
+        width: 75px;
+        height: 4px;
+        margin-top: 15px;
+    }
+
+    .faq-subtitle {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-top: 15px;
+    }
+
+    .so {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .mess,
+    .miss {
+        gap: 20px;
+    }
+
+    .faq-item {
+        padding: 25px 23px;
+        border-radius: 13px;
+    }
+
+    .faq-item::before {
+        width: 4px;
+    }
+
+    .faq-item:hover {
+        transform: translateY(-3px);
+    }
+
+    .need,
+    .rose,
+    .any,
+    .pay,
+    .con,
+    .call {
+        font-size: 18px;
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+
+    .more,
+    .then,
+    .wol,
+    .roll,
+    .jo,
+    .sa {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    /* Footer */
+
+    .site-footer {
+        padding-top: 45px;
+    }
+
+    .footer-container {
+        width: 90%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        padding-bottom: 40px;
+    }
+
+    .footer-container h3 {
+        font-size: 19px;
+        margin-bottom: 20px;
+    }
+
+    .footer-about {
+        max-width: 100%;
+    }
+
+    .footer-logo {
+        width: 85px;
+        height: 65px;
+    }
+
+    .footer-about p,
+    .footer-contact p,
+    .footer-social p {
+        font-size: 14px;
+    }
+
+    .footer-links ul li a {
+        font-size: 14px;
+    }
+
+    .social-icons {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .social-icons a {
+        width: 40px;
+        height: 40px;
+    }
+
+    .social-icons img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .footer-bottom {
+        padding: 18px 12px;
+    }
+
+    .footer-bottom p {
+        font-size: 13px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE DEVICES
+===================================== */
+
+@media (max-width: 480px) {
+
+    .faq-section {
+        width: 92%;
+        padding: 35px 0 45px;
+    }
+
+    .jet {
+        font-size: 27px;
+    }
+
+    .faq-subtitle {
+        font-size: 14px;
+    }
+
+    .fee {
+        margin-bottom: 30px;
+    }
+
+    .so {
+        gap: 18px;
+    }
+
+    .mess,
+    .miss {
+        gap: 18px;
+    }
+
+    .faq-item {
+        padding: 22px 19px;
+        min-height: auto;
+    }
+
+    .need,
+    .rose,
+    .any,
+    .pay,
+    .con,
+    .call {
+        font-size: 17px;
+    }
+
+    .more,
+    .then,
+    .wol,
+    .roll,
+    .jo,
+    .sa {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Footer */
+
+    .site-footer {
+        padding-top: 35px;
+    }
+
+    .footer-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-bottom: 30px;
+    }
+
+    .footer-container h3 {
+        font-size: 18px;
+        margin-bottom: 17px;
+    }
+
+    .footer-logo {
+        width: 80px;
+        height: 60px;
+    }
+
+    .footer-about p,
+    .footer-contact p,
+    .footer-social p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .footer-links ul li {
+        margin-bottom: 12px;
+    }
+
+    .footer-links ul li a {
+        font-size: 14px;
+    }
+
+    .social-icons a {
+        width: 38px;
+        height: 38px;
+    }
+
+    .social-icons img {
+        width: 21px;
+        height: 21px;
+    }
+
+    .footer-bottom {
+        padding: 16px 10px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* =====================================
+   EXTRA SMALL MOBILE DEVICES
+===================================== */
+
+@media (max-width: 360px) {
+
+    .jet {
+        font-size: 24px;
+    }
+
+    .faq-subtitle {
+        font-size: 13px;
+    }
+
+    .faq-item {
+        padding: 19px 16px;
+    }
+
+    .need,
+    .rose,
+    .any,
+    .pay,
+    .con,
+    .call {
+        font-size: 16px;
+    }
+
+    .more,
+    .then,
+    .wol,
+    .roll,
+    .jo,
+    .sa {
+        font-size: 13px;
+    }
+
+    .footer-container {
+        width: 92%;
+    }
+
+    .footer-container h3 {
+        font-size: 17px;
+    }
+
+}

@@ -1,0 +1,823 @@
+
+/* =====================================
+   GENERAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body.background {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6ff;
+    color: #172554;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* =====================================
+   CONTACT HEADER
+===================================== */
+
+.contact-header {
+    width: 100%;
+    position: relative;
+    padding: 100px 20px 85px;
+    text-align: center;
+    background: linear-gradient(
+        120deg,
+        #172554 0%,
+        #263b80 50%,
+        #7041a6 100%
+    );
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.contact-header::before,
+.contact-header::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+    pointer-events: none;
+}
+
+.contact-header::before {
+    width: 260px;
+    height: 260px;
+    top: -120px;
+    left: -70px;
+}
+
+.contact-header::after {
+    width: 320px;
+    height: 320px;
+    bottom: -190px;
+    right: -80px;
+}
+
+.cont {
+    position: relative;
+    z-index: 1;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.small-title {
+    display: inline-block;
+    color: #c7d2fe;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.ask {
+    font-size: clamp(28px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.feat {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e0e7ff;
+}
+
+/* =====================================
+   FORM SECTION
+===================================== */
+
+.form-section {
+    width: 100%;
+    padding: 80px 20px 100px;
+    background: #f4f6ff;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 55px;
+    background: #ffffff;
+    border-radius: 22px;
+    border: 1px solid #e2e8ff;
+    box-shadow: 0 15px 45px rgba(31, 41, 100, 0.10);
+    transition: 0.3s ease;
+}
+
+.form-container:hover {
+    box-shadow: 0 20px 55px rgba(31, 41, 100, 0.14);
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.form-heading h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #263b80;
+    margin-bottom: 14px;
+}
+
+.form-heading p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* =====================================
+   FORM INPUT FIELDS
+===================================== */
+
+.bat {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.kay,
+.nay,
+.pipe,
+.clay {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.bat label {
+    display: block;
+    color: #263b80;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.me,
+.were,
+.read,
+.rell {
+    width: 100%;
+    height: 58px;
+    padding: 0 18px;
+    border: 1.5px solid #dbe2f5;
+    border-radius: 12px;
+    outline: none;
+    background: #f8faff;
+    color: #172554;
+    font-size: 15px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.me::placeholder,
+.were::placeholder,
+.read::placeholder,
+.rell::placeholder {
+    color: #94a3b8;
+}
+
+.me:hover,
+.were:hover,
+.read:hover,
+.rell:hover {
+    border-color: #9ba9e6;
+}
+
+.me:focus,
+.were:focus,
+.read:focus,
+.rell:focus {
+    border-color: #5145cd;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(81, 69, 205, 0.10);
+}
+
+/* =====================================
+   SUBMIT BUTTON
+===================================== */
+
+.rol {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    min-height: 58px;
+    margin: 40px auto 0;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(120deg, #263b80, #7041a6);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: inherit;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(38, 59, 128, 0.18);
+    transition: all 0.3s ease;
+}
+
+.rol:hover {
+    background: linear-gradient(120deg, #172554, #51318a);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(38, 59, 128, 0.28);
+}
+
+.rol:active {
+    transform: translateY(-1px);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.sad {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    width: 100%;
+    padding: 65px 9%;
+    background: linear-gradient(
+        120deg,
+        #172554,
+        #263b80,
+        #38245f
+    );
+    color: #ffffff;
+}
+
+.per,
+.pine {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.ray {
+    font-size: 27px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.lose {
+    max-width: 460px;
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* Social Icons */
+
+.pot {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.pot a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.10);
+    transition: all 0.3s ease;
+}
+
+.pot a:hover {
+    background: rgba(255, 255, 255, 0.22);
+    transform: translateY(-5px);
+}
+
+.pot img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+/* Footer Contact Details */
+
+.vibe {
+    text-align: right;
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 2;
+}
+
+.vibe h3 {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.vibe p {
+    margin-bottom: 4px;
+}
+
+.footer-bottom {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   RESPONSIVE MEDIA QUERIES
+===================================== */
+
+
+/* =====================================
+   LARGE LAPTOPS (1200px)
+===================================== */
+
+@media (max-width: 1200px) {
+
+    .contact-header {
+        padding: 85px 25px 75px;
+    }
+
+    .form-container {
+        max-width: 900px;
+        padding: 45px;
+    }
+
+    .bat {
+        gap: 25px;
+    }
+
+    .sad {
+        padding: 60px 6%;
+        gap: 40px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS (992px)
+===================================== */
+
+@media (max-width: 992px) {
+
+    /* Contact Header */
+
+    .contact-header {
+        padding: 75px 25px 65px;
+    }
+
+    .small-title {
+        font-size: 13px;
+        letter-spacing: 3px;
+    }
+
+    .ask {
+        font-size: 36px;
+    }
+
+    .feat {
+        font-size: 16px;
+        max-width: 650px;
+    }
+
+    /* Form Section */
+
+    .form-section {
+        padding: 60px 25px 75px;
+    }
+
+    .form-container {
+        max-width: 750px;
+        padding: 40px;
+        border-radius: 18px;
+    }
+
+    .form-heading h2 {
+        font-size: 28px;
+    }
+
+    .bat {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .me,
+    .were,
+    .read,
+    .rell {
+        height: 54px;
+    }
+
+    /* Footer */
+
+    .sad {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 55px 7%;
+    }
+
+    .per,
+    .pine {
+        width: 100%;
+    }
+
+    .lose {
+        max-width: 600px;
+    }
+
+    .vibe {
+        text-align: left;
+    }
+
+    .footer-bottom {
+        margin-top: 20px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS AND MOBILE (768px)
+===================================== */
+
+@media (max-width: 768px) {
+
+    /* Contact Header */
+
+    .contact-header {
+        padding: 65px 20px 55px;
+    }
+
+    .small-title {
+        font-size: 12px;
+        letter-spacing: 2.5px;
+        margin-bottom: 15px;
+    }
+
+    .ask {
+        font-size: 32px;
+        line-height: 1.3;
+        margin-bottom: 15px;
+    }
+
+    .feat {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .contact-header::before {
+        width: 200px;
+        height: 200px;
+        top: -100px;
+        left: -70px;
+    }
+
+    .contact-header::after {
+        width: 230px;
+        height: 230px;
+        bottom: -140px;
+        right: -70px;
+    }
+
+    /* Form Section */
+
+    .form-section {
+        padding: 50px 20px 60px;
+    }
+
+    .form-container {
+        padding: 35px 28px;
+        border-radius: 16px;
+    }
+
+    .form-heading {
+        margin-bottom: 35px;
+    }
+
+    .form-heading h2 {
+        font-size: 26px;
+    }
+
+    .form-heading p {
+        font-size: 15px;
+    }
+
+    .bat {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .bat label {
+        font-size: 14px;
+        margin-bottom: 9px;
+    }
+
+    .me,
+    .were,
+    .read,
+    .rell {
+        height: 52px;
+        padding: 0 15px;
+        font-size: 14px;
+    }
+
+    .rol {
+        max-width: 100%;
+        min-height: 54px;
+        margin-top: 30px;
+        font-size: 15px;
+    }
+
+    /* Footer */
+
+    .sad {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 45px 7%;
+    }
+
+    .ray {
+        font-size: 24px;
+    }
+
+    .lose {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .pot {
+        gap: 13px;
+        flex-wrap: wrap;
+    }
+
+    .pot a {
+        width: 44px;
+        height: 44px;
+    }
+
+    .pot img {
+        width: 26px;
+        height: 26px;
+    }
+
+    .vibe {
+        font-size: 15px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+    .vibe h3 {
+        font-size: 19px;
+    }
+
+    .footer-bottom {
+        font-size: 13px;
+        padding-top: 18px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE DEVICES (480px)
+===================================== */
+
+@media (max-width: 480px) {
+
+    /* Contact Header */
+
+    .contact-header {
+        padding: 55px 16px 45px;
+    }
+
+    .small-title {
+        font-size: 11px;
+        letter-spacing: 2px;
+        margin-bottom: 13px;
+    }
+
+    .ask {
+        font-size: 27px;
+        margin-bottom: 13px;
+    }
+
+    .feat {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* Form Section */
+
+    .form-section {
+        padding: 35px 14px 45px;
+    }
+
+    .form-container {
+        padding: 27px 19px;
+        border-radius: 14px;
+    }
+
+    .form-heading {
+        margin-bottom: 28px;
+    }
+
+    .form-heading h2 {
+        font-size: 23px;
+        margin-bottom: 10px;
+    }
+
+    .form-heading p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .bat {
+        grid-template-columns: 1fr;
+        gap: 19px;
+    }
+
+    .bat label {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+    .me,
+    .were,
+    .read,
+    .rell {
+        height: 48px;
+        padding: 0 13px;
+        font-size: 13px;
+        border-radius: 9px;
+    }
+
+    .rol {
+        width: 100%;
+        min-height: 49px;
+        margin-top: 25px;
+        padding: 13px 18px;
+        font-size: 14px;
+        border-radius: 9px;
+    }
+
+    /* Footer */
+
+    .sad {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 35px 6%;
+    }
+
+    .ray {
+        font-size: 22px;
+        margin-bottom: 13px;
+    }
+
+    .lose {
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 20px;
+    }
+
+    .pot {
+        gap: 11px;
+    }
+
+    .pot a {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+    }
+
+    .pot img {
+        width: 23px;
+        height: 23px;
+    }
+
+    .vibe {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .vibe h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .footer-bottom {
+        margin-top: 18px;
+        padding-top: 15px;
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+}
+
+
+/* =====================================
+   EXTRA SMALL MOBILE (360px)
+===================================== */
+
+@media (max-width: 360px) {
+
+    .contact-header {
+        padding: 45px 12px 40px;
+    }
+
+    .small-title {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .ask {
+        font-size: 24px;
+    }
+
+    .feat {
+        font-size: 13px;
+    }
+
+    .form-section {
+        padding: 30px 10px 40px;
+    }
+
+    .form-container {
+        padding: 23px 15px;
+    }
+
+    .form-heading h2 {
+        font-size: 21px;
+    }
+
+    .form-heading p {
+        font-size: 13px;
+    }
+
+    .me,
+    .were,
+    .read,
+    .rell {
+        height: 45px;
+        font-size: 12px;
+    }
+
+    .rol {
+        min-height: 46px;
+        font-size: 13px;
+    }
+
+    .sad {
+        padding: 30px 5%;
+        gap: 22px;
+    }
+
+    .ray {
+        font-size: 20px;
+    }
+
+    .lose {
+        font-size: 13px;
+    }
+
+    .pot a {
+        width: 37px;
+        height: 37px;
+    }
+
+    .pot img {
+        width: 21px;
+        height: 21px;
+    }
+
+    .vibe {
+        font-size: 13px;
+    }
+
+    .vibe h3 {
+        font-size: 17px;
+    }
+
+    .footer-bottom {
+        font-size: 11px;
+    }
+
+}

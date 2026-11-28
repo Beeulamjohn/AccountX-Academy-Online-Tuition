@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Courses We Offer | AccountX Academy</title>
+
+    <link rel="stylesheet" href="{% static 'css/at.css' %}">
+</head>
+
+<body class="background">
+
+    <!-- COURSES SECTION -->
+
+    <section class="courses-section">
+
+        <!-- PAGE HEADING -->
+
+        <div class="what">
+            <div class="offer">
+                Courses We Offer
+            </div>
+
+            <p class="course-subtitle">
+                Explore our online learning programs designed to help students
+                build confidence and achieve academic success.
+            </p>
+        </div>
+
+
+        <!-- INDIVIDUAL TUITION -->
+
+        <div class="one">
+
+            <div class="boot">
+                <div class="point">
+                    <img src="{% static 'images/online.jpg' %}"
+                         alt="Individual Tuition">
+                </div>
+            </div>
+
+            <div class="hell">
+
+                <div class="com">
+                    <u>Individual Tuition</u>
+                </div>
+
+                <div class="neck">
+
+                    Get one-to-one tutoring program for +1 and +2 Accountancy,
+                    Business Studies and Economics. Personalized tuition for
+                    students for a better learning experience. Interactive online
+                    sessions, screen-sharing for numerical problems, and recorded
+                    sessions for revision. Emphasize personalized attention,
+                    flexibility, comfort, improved grades, tailored learning,
+                    and expert guidance.
+
+                    <br><br>
+
+                    We provide online tutoring assuring 100% quality.
+
+                    <br><br>
+
+                    <a href="{% url 'contact' %}" class="course-button">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOUNDATION PROGRAMS -->
+
+        <div class="who">
+
+            <div class="vest">
+                <div class="fall">
+                    <img src="{% static 'images/best.jpg' %}"
+                         alt="Foundation Programs">
+                </div>
+            </div>
+
+            <div class="gain">
+
+                <div class="out">
+                    <u>Foundation Programs</u>
+                </div>
+
+                <div class="line">
+
+                    The foundation course is designed for classes 5 to 8 to
+                    strengthen their basics in various challenging subjects.
+                    Whether your child struggles with Mathematics, we provide
+                    one-on-one online lessons to help them improve and gain
+                    confidence. We help students overcome their fear of math
+                    by breaking down complex formulas into easy-to-understand
+                    steps.
+
+                    <br><br>
+
+                    <a href="{% url 'contact' %}" class="course-button">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER SECTION -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- ABOUT -->
+
+            <div class="footer-about">
+
+                <img src="{% static 'images/logo-removebg-preview.png' %}"
+                     alt="AccountX Academy Logo"
+                     class="footer-logo">
+
+                <h3>AccountX Academy</h3>
+
+                <p>
+                    AccountX Academy provides quality online tuition classes
+                    with experienced guidance, individual attention, and
+                    effective learning support for students.
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="{% url 'home' %}">Home</a></li>
+                    <li><a href="{% url 'courses' %}">Courses</a></li>
+                    <li><a href="{% url 'care' %}">FAQ</a></li>
+                    <li><a href="{% url 'about' %}">About Us</a></li>
+                    <li><a href="{% url 'contact' %}">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    📧
+                    <a href="mailto:accountxacademy@gmail.com">
+                        accountxacademy@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    📱
+                    <a href="https://wa.me/91XXXXXXXXXX" target="_blank">
+                        WhatsApp Us
+                    </a>
+                </p>
+
+                <p>
+                    📍 Online Tuition Classes
+                </p>
+
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="footer-social">
+
+                <h3>Follow Us</h3>
+
+                <p>Connect with us through social media.</p>
+
+                <div class="social-icons">
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       aria-label="Instagram">
+
+                        <img src="{% static 'images/instagram-icon.png' %}"
+                             alt="Instagram">
+
+                    </a>
+
+                    <a href="mailto:accountxacademy@gmail.com"
+                       aria-label="Email">
+
+                        <img src="{% static 'images/email-icon.png' %}"
+                             alt="Email">
+
+                    </a>
+
+                    <a href="https://wa.me/91XXXXXXXXXX"
+                       target="_blank"
+                       aria-label="WhatsApp">
+
+                        <img src="{% static 'images/whatsapp-icon.png' %}"
+                             alt="WhatsApp">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 AccountX Academy. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
