@@ -8,8 +8,15 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # SECURITY
 SECRET_KEY = 'django-insecure-0x&6-rh6g#!&lw&ascdqb@6kl%pg*!k4n2m39d4ac&y(*^4_ii'
 DEBUG = True
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'localhost',
+    '127.0.0.1',
+    'accountx-academy-online-tuition-4xi4.onrender.com',
+]
 
+CSRF_TRUSTED_ORIGINS = [
+    'https://accountx-academy-online-tuition-4xi4.onrender.com',
+]
 
 # APPLICATIONS
 INSTALLED_APPS = [
